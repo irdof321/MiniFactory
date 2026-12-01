@@ -1,35 +1,35 @@
+
 cmake_minimum_required(VERSION 3.22)
 
-#
-# This file is generated only once,
-# and is not re-generated if converter is called multiple times.
-#
-# User is free to modify the file as much as necessary
-#
+# Project configuration
+set(CMAKE_PROJECT_NAME MiniFactory)
 
-# Setup compiler settings
-set(CMAKE_C_STANDARD 11)
-set(CMAKE_C_STANDARD_REQUIRED ON)
-set(CMAKE_C_EXTENSIONS ON)
-
-
-# Define the build type
+# Default build configuration
 if(NOT CMAKE_BUILD_TYPE)
     set(CMAKE_BUILD_TYPE "Debug")
 endif()
 
-# Set the project name
-set(CMAKE_PROJECT_NAME MiniFactory)
-
-# Enable compile command to ease indexing with e.g. clangd
+# Export compilation commands for development tools
 set(CMAKE_EXPORT_COMPILE_COMMANDS TRUE)
 
-# Core project settings
-project(${CMAKE_PROJECT_NAME})
-message("Build type: " ${CMAKE_BUILD_TYPE})
+# Enable C, C++ and Assembly
+project(${CMAKE_PROJECT_NAME} LANGUAGES C CXX ASM)
 
-# Enable CMake support for ASM and C languages
-enable_language(C ASM)
+# C language configuration
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_C_EXTENSIONS ON)
+
+# C++ language configuration
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+message(STATUS "Build type: ${CMAKE_BUILD_TYPE}")
+message(STATUS "C compiler: ${CMAKE_C_COMPILER}")
+message(STATUS "C++ compiler: ${CMAKE_CXX_COMPILER}")
+
+
 
 # Create an executable object type
 add_executable(${CMAKE_PROJECT_NAME})
@@ -47,6 +47,11 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user sources here
     Core/Inc/machine_fsm.c
     Core/Src/test_machine_fsm.c
+    Core/Src/cpp_test.cpp
+    Core/App/FSM/event.hpp
+    Core/App/FSM/event.cpp
+    Core/App/FSM/transition.cpp
+    Core/App/FSM/state.cpp
 )
 
 # Add include paths
