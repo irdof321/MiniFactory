@@ -2,13 +2,10 @@
 #define TRANSITION_HPP
 
 #include <cstdint>
+#include <map>
+#include <utility>
 
-struct StateMachineTransition
-{
-    std::uint8_t currentStateId;
-    std::uint8_t eventId;
-    std::uint8_t nextStateId;
-};
+using TransitionMap = std::map<std::pair<std::uint16_t , std::uint8_t >, std::uint16_t >;
 
 
 #endif // TRANSITION_HPP

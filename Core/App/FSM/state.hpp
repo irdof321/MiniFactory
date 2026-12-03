@@ -28,9 +28,9 @@ private:
     SMState( const SMState& state) = default;
 
     std::uint16_t getId() const;
-    void enter(StateMachine& machine, const SMEvent* event);
-    void update(StateMachine& machine, const SMEvent* event);
-    void exit(StateMachine& machine, const SMEvent* event);
+    void enter(StateMachine& machine, const SMEvent* event) const;
+    void update(StateMachine& machine, const SMEvent* event) const;
+    void exit(StateMachine& machine, const SMEvent* event) const;
 };
 
 #endif // STATE_HPP

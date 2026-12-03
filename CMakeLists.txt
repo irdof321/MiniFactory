@@ -52,6 +52,7 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     Core/App/FSM/event.cpp
     Core/App/FSM/transition.cpp
     Core/App/FSM/state.cpp
+    Core/App/FSM/statemachine.cpp
 )
 
 # Add include paths

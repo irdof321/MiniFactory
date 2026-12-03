@@ -27,7 +27,8 @@ enum class SMStatus : std::uint8_t
     InvalidLifecycle,
     StateNotFound,
     NoEvent,
-    InvalidArgument
+    InvalidArgument,
+    Error
 };
 
 
