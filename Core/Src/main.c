@@ -25,8 +25,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-#include "machine_fsm.h"
-#include "test_machine_fsm.h"
+
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -94,19 +93,7 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
 
-volatile TestResult queueTest = TestEventQueue();
 
-volatile TestResult initTest = TestStateMachineInitialize();
-
-volatile TestResult pushTest = TestStateMachinePushEvent();
-
-volatile TestResult popTest = TestStateMachinePopEvent();
-
-volatile TestResult transitionTest = TestStateMachineAddTransition();
-
-volatile TestResult findTransitionTest = TestStateMachineFindTransition();
-
-volatile TestResult startTest = TestStateMachineStart();
   /* USER CODE END 2 */
 
   /* Init scheduler */

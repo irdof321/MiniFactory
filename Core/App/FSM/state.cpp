@@ -18,22 +18,22 @@ std::uint16_t SMState::getId() const {
 	return id_;
 }
 
-void SMState::enter(StateMachine& machine, const SMEvent* event) {
-	if (onEnter != nullptr) {
-		onEnter(machine, event);
-	}
+void SMState::enter(StateMachine& machine, const SMEvent* event) const {
+    if (onEnter != nullptr) {
+        onEnter(machine, event);
+    }
 }
 
-void SMState::update(StateMachine& machine, const SMEvent* event) {
-	if (onUpdate != nullptr) {
-		onUpdate(machine, event);
-	}
+void SMState::update(StateMachine& machine, const SMEvent* event) const {
+    if (onUpdate != nullptr) {
+        onUpdate(machine, event);
+    }
 }
 
-void SMState::exit(StateMachine& machine, const SMEvent* event) {
-	if (onExit != nullptr) {
-		onExit(machine, event);
-	}
+void SMState::exit(StateMachine& machine, const SMEvent* event) const {
+    if (onExit != nullptr) {
+        onExit(machine, event);
+    }
 }
 
 
