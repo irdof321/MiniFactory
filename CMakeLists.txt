@@ -42,6 +42,7 @@ target_sources(${PROJECT_NAME} PRIVATE
     Core/App/FSM/transition.cpp
     Core/App/FSM/state.cpp
     Core/App/FSM/statemachine.cpp
+    Core/App/Drivers/stepper28byj48.cpp
 )
 
 # Application include directories

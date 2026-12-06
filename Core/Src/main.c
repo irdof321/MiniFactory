@@ -21,6 +21,7 @@
 #include "cmsis_os.h"
 #include "usart.h"
 #include "gpio.h"
+#include "stepper_test.h"
 
 
 /* Private includes ----------------------------------------------------------*/
@@ -92,7 +93,7 @@ int main(void)
   MX_GPIO_Init();
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
-
+  Stepper_RunTest();
 
   /* USER CODE END 2 */
 
