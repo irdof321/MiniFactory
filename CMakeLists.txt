@@ -37,6 +37,7 @@ target_sources(${PROJECT_NAME} PRIVATE
     Core/Inc/machine_fsm.c
     Core/Src/test_machine_fsm.c
     Core/Src/cpp_test.cpp
+    Core/Src/stepper_test.cpp
 
     Core/App/FSM/event.cpp
     Core/App/FSM/transition.cpp
@@ -48,6 +49,7 @@ target_sources(${PROJECT_NAME} PRIVATE
 # Application include directories
 target_include_directories(${PROJECT_NAME} PRIVATE
     Core/App/FSM
+    Core/App/Drivers
 )
 
 # Remove incorrect implicit library dependency

@@ -21,12 +21,12 @@
 #include "cmsis_os.h"
 #include "usart.h"
 #include "gpio.h"
-#include "stepper_test.h"
 
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 
+#include "stepper_test.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
